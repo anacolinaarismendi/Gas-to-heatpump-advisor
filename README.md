@@ -2,10 +2,10 @@
 
 ### *Modelado Físico del Consumo de Gas con Grados-Día (Frankfurt), Incertidumbre y Comparativa Multi-Escenario (ETS-2)*
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gas-to-heatpump-advisor-hea.streamlit.app)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-> **Nombre sugerido para el repositorio en GitHub:** `gas-to-heatpump-advisor`
+> 🌐 **Aplicación desplegada en vivo:** [https://gas-to-heatpump-advisor-hea.streamlit.app](https://gas-to-heatpump-advisor-hea.streamlit.app)
 
 Esta aplicación interactiva en **Streamlit** modela el consumo de gas natural de un edificio residencial en **Frankfurt am Main** a partir de la temperatura exterior (**Grados-Día de Calefacción / HDD**, estándar alemán VDI 2067 con datos de **Open-Meteo / DWD**), cuantifica la **incertidumbre meteorológica y del modelo**, y compara el coste total acumulado a 15 años entre mantener una caldera de gas nueva o instalar un **Sistema Híbrido** (Bomba de calor + Gas) bajo múltiples escenarios de precios y carbono (**EU ETS-2**).
 
@@ -86,8 +86,8 @@ Esta aplicación interactiva en **Streamlit** modela el consumo de gas natural d
 
 1. **Clona el repositorio:**
    ```bash
-   git clone https://github.com/TU_USUARIO/gas-to-heatpump-advisor.git
-   cd gas-to-heatpump-advisor
+   git clone https://github.com/anacolinaarismendi/Gas-to-heatpump-advisor.git
+   cd Gas-to-heatpump-advisor
    ```
 
 2. **Crea y activa un entorno virtual:**
@@ -116,10 +116,12 @@ Esta aplicación interactiva en **Streamlit** modela el consumo de gas natural d
 
 ## 🌍 Despliegue en Streamlit Community Cloud
 
-1. Crea un repositorio nuevo en GitHub con un nombre descriptivo, por ejemplo **`gas-to-heatpump-advisor`**, y sube la rama limpia `main`.
-2. Entra en [Streamlit Community Cloud](https://share.streamlit.io/) y haz clic en **"New app"**.
-3. Selecciona tu repositorio (`gas-to-heatpump-advisor`), rama `main` y archivo principal `app.py`.
-4. Pulsa **"Deploy"**. La app no requiere claves de API (Open-Meteo es abierto y tiene caché local de respaldo).
+La aplicación está desplegada en vivo en: **[https://gas-to-heatpump-advisor-hea.streamlit.app](https://gas-to-heatpump-advisor-hea.streamlit.app)**
+
+Para desplegar tu propia instancia en [Streamlit Community Cloud](https://share.streamlit.io/):
+1. Haz fork o sube este repositorio (`anacolinaarismendi/Gas-to-heatpump-advisor`) a tu cuenta de GitHub.
+2. En Streamlit Community Cloud, pulsa **"New app"**, selecciona la rama `main` y el archivo principal `app.py`.
+3. Pulsa **"Deploy"**. No requiere claves de API (Open-Meteo es abierto y cuenta con caché local de respaldo).
 
 ---
 
